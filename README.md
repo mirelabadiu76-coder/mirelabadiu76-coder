@@ -1,6 +1,6 @@
 ## About Me
 
-I'm currently developing my skills in Data Analytics, building on my educational background in Strategic Procurement and my technical background in Mechanical Engineering.
+I'm currently developing my skills in Data Analytics, building on my educational background in Strategic Purchasing and Public Procurement and my technical background in Mechanical Engineering.
 
 I'm interested in how data can support better business decisions, improve processes and create value for organisations.
 
